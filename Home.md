@@ -1,6 +1,8 @@
 # Welcome to the Amazon_AWS_DDNS_Client wiki!
+
 ##Code notes
-See 
+
+See [Code notes](https://github.com/ArthurMitchell42/Amazon_AWS_DDNS_Client/wiki/Code-notes)
 
 ## The credentials information
 The credentials can be stored in a file called ‘credentials’ or kept in environment variables.
