@@ -20,4 +20,9 @@ The code looks first for the s3_user profile and if that isn’t present it try�
 <br>
 If the default profile isn’t found a session object is created with no profile listed. When a BOTO3 function needs authorisation it then falls back to the two environment variables AWS_ACCESS_KEY_ID and AWS_SECRET_ACCESS_KEY which explicitly list credential information.
 
+# Getting the external IP address
+
+[Code](https://github.com/ArthurMitchell42/Amazon_AWS_DDNS_Client/blob/06bce00089df4d6b27db08f86bf151fbf89a2b06/AWS_Route53_DDNS.py#L139)
+
+The Get_External_IP_From_AWS method uses a call to http://checkip.amazonaws.com to get the external address. This URL neatly returns just a string with the address.
 
