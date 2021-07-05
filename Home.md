@@ -7,7 +7,7 @@ Linux:
 > ~/.aws/credentials 
 
 Windows: 
-> C:\Users\USERNAME\.aws\credentials 
+> C:\Users\USERNAME\\.aws\credentials 
 
 Set an absolute location for the credentials file using the environment variable:
 > AWS_SHARED_CREDENTIALS_FILE = "C:\Users\Arthur\Documents\Software\Amazon_AWS\credentials"
