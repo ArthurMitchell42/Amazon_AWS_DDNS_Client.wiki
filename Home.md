@@ -1,6 +1,6 @@
 # Welcome to the Amazon_AWS_DDNS_Client wiki!
 
-##Code notes
+## Code notes
 
 See [Code notes](https://github.com/ArthurMitchell42/Amazon_AWS_DDNS_Client/wiki/Code-notes)
 
