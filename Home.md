@@ -13,7 +13,7 @@ Set an absolute location for the credentials file using the environment variable
 > AWS_SHARED_CREDENTIALS_FILE = "C:\Users\Arthur\Documents\Software\Amazon_AWS\credentials"
 
 Using environment variables 
-> AWS_ACCESS_KEY_ID = XXXXXXXXXXXXXXXXXXXX 
+> AWS_ACCESS_KEY_ID = XXXXXXXXXXXXXXXXXXXX <br>
 > AWS_SECRET_ACCESS_KEY = YYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYY 
 
 ##To install the BOTO3 package:
